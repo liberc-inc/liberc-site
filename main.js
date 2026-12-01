@@ -78,3 +78,10 @@ addEventListener('scroll',()=>hd.classList.toggle('scrolled',scrollY>8),{passive
     e.preventDefault();w.className='wipe cover';setTimeout(function(){location.href=href},480);
   });
 })();
+/* スマホのメニュー（開け閉め） */
+(function(){
+  var hd=document.getElementById('hd'),b=document.querySelector('.menu-btn');
+  if(!hd||!b) return;
+  b.addEventListener('click',function(){var o=hd.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  hd.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){hd.classList.remove('open');b.setAttribute('aria-expanded','false')})});
+})();
