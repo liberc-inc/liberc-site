@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://liberc.co.jp/sitemap.xml
