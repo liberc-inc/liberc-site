@@ -232,6 +232,9 @@ header nav a.l.on{color:#fff}
 .answer p{max-width:none}
 @media (max-width:720px){br.pc{display:none}}
 
+/* 12/3 「一体」の「一」がマーカーに埋もれないよう、トップの大見出しだけマーカーを低く細く */
+.hero h1 .mk::before{height:.22em;bottom:.02em}
+
 /* ===== LiberC モーション（2026-12-01） ===== */
 :root{--accent:#2F6BFF;--accent2:#9db6ff}
 .progress{position:fixed;left:0;top:0;height:2px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(0);z-index:60;pointer-events:none}
