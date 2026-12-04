@@ -275,6 +275,20 @@ header nav a.l.on{color:#fff}
 .cnote ul{margin:0;padding-left:1.2em;color:var(--sub);line-height:2;font-size:15px}
 @media (max-width:900px){.cbox{grid-template-columns:1fr;gap:24px}.steps.steps3{grid-template-columns:1fr}}
 
+/* 3段・真ん中おすすめ（2026-12-04） */
+.cases.menu3{align-items:stretch;margin-top:56px}
+.menu3 .mcard{position:relative;text-align:center;padding:34px 28px 26px}
+.menu3 .mcard .lead{margin:0 0 6px;font-size:13px;font-weight:700;color:var(--blue)}
+.menu3 .mcard h3{font-size:24px;margin:0 0 6px}
+.menu3 .mcard .k{margin-bottom:14px}
+.menu3 .mcard .pr{justify-content:center}
+.menu3 .mcard .who,.menu3 .mcard .inc{text-align:left}
+.menu3 .mcard.hot{border:2px solid #2F6BFF;box-shadow:0 26px 50px rgba(47,107,255,.18);transform:translateY(-10px)}
+.menu3 .mcard.hot .badge{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:#2F6BFF;color:#fff;font-size:13px;font-weight:700;letter-spacing:.08em;padding:6px 18px;border-radius:30px;white-space:nowrap}
+.menu3 .mcard.hot h3{color:#2F6BFF}
+.pnotes{margin:34px 0 0;padding-left:1.2em;font-size:13px;color:var(--sub);line-height:1.9}
+@media (max-width:900px){.menu3 .mcard.hot{transform:none;margin-top:12px}}
+
 /* ===== LiberC モーション（2026-12-01） ===== */
 :root{--accent:#2F6BFF;--accent2:#9db6ff}
 .progress{position:fixed;left:0;top:0;height:2px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(0);z-index:60;pointer-events:none}
