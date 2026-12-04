@@ -235,6 +235,46 @@ header nav a.l.on{color:#fff}
 /* 12/3 「一体」の「一」がマーカーに埋もれないよう、トップの大見出しだけマーカーを低く細く */
 .hero h1 .mk::before{height:.22em;bottom:.02em}
 
+/* 費用ページ：メニューの中身・比較表・事例（2026-12-04） */
+.mcard .who{margin:18px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:14px;line-height:1.8;color:var(--fg);font-weight:500}
+.mcard .inc{list-style:none;margin:14px 0 6px;padding:0}
+.mcard .inc li{position:relative;padding-left:1.5em;font-size:14px;line-height:1.9;color:var(--sub)}
+.mcard .inc li::before{content:"";position:absolute;left:2px;top:.7em;width:8px;height:5px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+.mcard:nth-child(2){border-color:#bcd0ff;box-shadow:0 20px 40px rgba(47,107,255,.10)}
+.ptable-wrap{margin-top:40px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.ptable{width:100%;min-width:640px;border-collapse:separate;border-spacing:0;background:var(--bg);border:1px solid var(--line);border-radius:18px;overflow:hidden;font-size:14px}
+.ptable th,.ptable td{padding:16px 18px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle}
+.ptable tbody th{text-align:left;font-weight:500;color:var(--fg)}
+.ptable thead th{font-size:15px;font-weight:700;background:#f6f8ff}
+.ptable thead th.hl{background:#2F6BFF;color:#fff}
+.ptable td:nth-child(3){background:#f3f6ff}
+.ptable .y{color:var(--blue);font-size:16px}.ptable .n{color:#b7bfd0}
+.ptable tr.sum th,.ptable tr.sum td{border-bottom:0;font-weight:700;font-size:15px;color:var(--fg);background:#eef2ff}
+.caseband{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+.caseband h2 em{font-style:normal;color:#9db6ff}
+.caseband .ba{display:flex;align-items:center;gap:22px;justify-content:center}
+.caseband .ba>div{text-align:center;font-family:Inter,sans-serif}
+.caseband .ba span{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:13px;color:#c9d3ea;margin-bottom:6px}
+.caseband .ba b{font-size:64px;font-weight:300;line-height:1}
+.caseband .ba small{font-family:"Zen Kaku Gothic New",sans-serif;font-size:15px;margin-left:4px}
+.caseband .ba .after b{color:#9db6ff}
+.caseband .arw{font-size:32px;color:#9db6ff}
+@media (max-width:900px){.caseband{grid-template-columns:1fr;gap:28px}.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}.caseband .ba b{font-size:48px}}
+
+/* お問い合わせページ（2026-12-04） */
+.cbox{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center;border:1px solid #bcd0ff;border-radius:24px;padding:clamp(28px,5vw,56px);background:linear-gradient(135deg,#f5f8ff,#fff);box-shadow:0 24px 48px rgba(47,107,255,.08)}
+.cbox h2{margin:8px 0 14px}
+.cbox .addr{font-size:clamp(26px,3.6vw,40px);font-weight:500;letter-spacing:-.01em;color:var(--fg);word-break:break-all}
+.cbtns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.cbtns .copy{border:1px solid #bcd0ff;background:#fff;cursor:pointer;font:inherit}
+.copied{min-height:1.5em;margin:12px 0 0;font-size:13px;color:var(--blue)}
+.steps.steps3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cnote{margin-top:40px;border-radius:18px;background:var(--bg);border:1px solid var(--line);padding:28px clamp(20px,4vw,40px)}
+.cnote h3{font-size:18px;margin:0 0 10px}
+.cnote ul{margin:0;padding-left:1.2em;color:var(--sub);line-height:2;font-size:15px}
+@media (max-width:900px){.cbox{grid-template-columns:1fr;gap:24px}.steps.steps3{grid-template-columns:1fr}}
+
 /* ===== LiberC モーション（2026-12-01） ===== */
 :root{--accent:#2F6BFF;--accent2:#9db6ff}
 .progress{position:fixed;left:0;top:0;height:2px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(0);z-index:60;pointer-events:none}
