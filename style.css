@@ -289,6 +289,17 @@ header nav a.l.on{color:#fff}
 .pnotes{margin:34px 0 0;padding-left:1.2em;font-size:13px;color:var(--sub);line-height:1.9}
 @media (max-width:900px){.menu3 .mcard.hot{transform:none;margin-top:12px}}
 
+/* よくある質問（2026-12-04） */
+.faq{margin-top:36px;display:grid;gap:12px}
+.faq-item{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:0 24px}
+.faq-item summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:14px;padding:20px 0;font-weight:700;font-size:16px;color:var(--fg)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(45deg);transition:transform .3s;flex:none}
+.faq-item[open] summary::after{transform:rotate(225deg)}
+.faq-item p{display:flex;gap:14px;margin:0;padding:0 0 22px;color:var(--sub);line-height:1.9;font-size:15px}
+.faq .q,.faq .a{flex:none;width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:Inter,sans-serif;font-size:14px;font-weight:600}
+.faq .q{background:#2F6BFF;color:#fff}.faq .a{background:#eef2ff;color:#2F6BFF}
+
 /* ===== LiberC モーション（2026-12-01） ===== */
 :root{--accent:#2F6BFF;--accent2:#9db6ff}
 .progress{position:fixed;left:0;top:0;height:2px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(0);z-index:60;pointer-events:none}
